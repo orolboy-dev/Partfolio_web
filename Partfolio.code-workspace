@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"name": "Partfolio",
+			"path": "../Partfolio"
+		},
+		{
+			"name": "node_modules",
+			"path": "../node_modules"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {}
+}
